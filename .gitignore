@@ -1,0 +1,30 @@
+# Base de datos local (datos de proyectos reales)
+etabs_data.db
+etabs_data.db-shm
+etabs_data.db-wal
+*.db
+
+# Entorno virtual Python
+.venv/
+venv/
+env/
+
+# Caché Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Variables de entorno
+.env
+.env.*
+
+# IDEs
+.vscode/
+.idea/
+*.suo
+*.user
+
+# Sistema operativo
+Thumbs.db
+.DS_Store
